@@ -3,11 +3,14 @@
 ================================================================
 Pura NSE stock list scan karke jo stocks apni 200 EMA (Exponential
 Moving Average) ko UPAR ya NEECHE cross kar rahe hain (latest candle
-par), unko yeh script find karta hai — Daily, Weekly aur Monthly,
-teeno timeframe par — aur result Excel file mein 3 alag sheets
+par), unko yeh script find karta hai - Daily, Weekly aur Monthly,
+teeno timeframe par - aur result Excel file mein 3 alag sheets
 (EMA200_Daily, EMA200_Weekly, EMA200_Monthly) mein save karta hai.
 Har sheet ke andar Bullish aur Bearish stocks alag-alag block mein
 dikhte hain.
+
+NOTE: Market open/band ka koi check nahi hai. Script jab bhi chalegi,
+Yahoo Finance ki latest available candle par scan karegi.
 
 NEW ENTRY TRACKING:
 Script har run ke baad apna result "ema200_history.json" file mein
@@ -31,7 +34,6 @@ import json
 import os
 import time
 from datetime import datetime
-from zoneinfo import ZoneInfo
 
 EMA_PERIOD = 200
 
@@ -77,9 +79,9 @@ def get_nse_stock_list():
 
 # ---------------------------------------------------------------------
 # 1a. Helper: yfinance ka data hamesha "clean" single-level columns
-#     ke saath milta hai (yeh naya yfinance MultiIndex columns deta
-#     hai, jisse "truth value of a Series is ambiguous" error aata
-#     hai agar isko flatten na karein).
+#     ke saath milta hai (naya yfinance MultiIndex columns deta hai,
+#     jisse "truth value of a Series is ambiguous" error aata hai agar
+#     isko flatten na karein).
 # ---------------------------------------------------------------------
 
 def flatten_columns(data):
@@ -137,7 +139,7 @@ def scan_timeframe(symbols, interval_label, resample_rule=None):
     for i, symbol in enumerate(symbols, 1):
         try:
             data = yf.download(symbol, period="5y", interval="1d",
-                                progress=False, auto_adjust=True)
+                               progress=False, auto_adjust=True)
             if data is None or data.empty:
                 continue
 
@@ -173,6 +175,10 @@ def scan_timeframe(symbols, interval_label, resample_rule=None):
 
     return results
 
+
+# ---------------------------------------------------------------------
+# 3. History (NEW entry tracking)
+# ---------------------------------------------------------------------
 
 def load_history():
     """
@@ -212,7 +218,7 @@ def split_bull_bear(results, timeframe_label, prev_history):
     cols = ["Symbol", "Signal", "Last Close", "Date", "New Entry"]
     if not results:
         empty = pd.DataFrame(columns=cols)
-        return empty, empty
+        return empty, empty.copy()
 
     df = pd.DataFrame(results)
     df["New Entry"] = df.apply(
@@ -220,7 +226,7 @@ def split_bull_bear(results, timeframe_label, prev_history):
         not in prev_history else "",
         axis=1
     )
-    df = df[["Symbol", "Signal", "Last Close", "Date", "New Entry"]]
+    df = df[cols]
 
     df_bull = df[df["Signal"].str.contains("Bullish")] \
         .sort_values(["New Entry", "Symbol"], ascending=[False, True]).reset_index(drop=True)
@@ -232,7 +238,7 @@ def split_bull_bear(results, timeframe_label, prev_history):
 def write_bull_bear_sheet(writer, sheet_name, df_bull, df_bear):
     """
     Ek hi sheet mein Bullish list left side (col A) aur Bearish list
-    right side (col F se) mein, apne apne heading ke saath likhta hai.
+    right side (col G se) mein, apne apne heading ke saath likhta hai.
     """
     from openpyxl.styles import Font, PatternFill
 
@@ -240,9 +246,7 @@ def write_bull_bear_sheet(writer, sheet_name, df_bull, df_bear):
     worksheet = workbook.create_sheet(sheet_name)
 
     BULL_START_COL = 1   # A
-    BEAR_START_COL = 6   # F  (1 col gap after 4-col bullish block)
-    HEADER_ROW = 1
-    TITLE_ROW = 0
+    BEAR_START_COL = 7   # G  (1 col gap after 5-col bullish block A-E)
 
     new_bull_count = int((df_bull["New Entry"] == "NEW").sum()) if len(df_bull) else 0
     new_bear_count = int((df_bear["New Entry"] == "NEW").sum()) if len(df_bear) else 0
@@ -279,17 +283,16 @@ def write_bull_bear_sheet(writer, sheet_name, df_bull, df_bear):
     write_block(df_bull, BULL_START_COL)
     write_block(df_bear, BEAR_START_COL)
 
-    # Column widths thoda adjust
-    widths = {"A": 16, "B": 24, "C": 12, "D": 12, "E": 11,
-              "F": 16, "G": 24, "H": 12, "I": 12, "J": 11}
+    # Column widths
+    widths = {"A": 16, "B": 34, "C": 12, "D": 12, "E": 11, "F": 3,
+              "G": 16, "H": 34, "I": 12, "J": 12, "K": 11}
     for col, w in widths.items():
         worksheet.column_dimensions[col].width = w
 
 
-
 # ---------------------------------------------------------------------
-# Telegram: credentials GitHub Secrets se environment variables ke
-# through aate hain (TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID).
+# 4. Telegram: credentials GitHub Secrets se environment variables ke
+#    through aate hain (TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID).
 # ---------------------------------------------------------------------
 
 def send_telegram_message(text):
@@ -323,34 +326,11 @@ def send_telegram_file(file_path, caption=""):
         print(f"[Warning] Telegram file fail: {e}")
 
 
-def is_market_open_today():
-    """
-    Nifty 50 (^NSEI) ka latest candle check karta hai. Agar uski date
-    aaj (IST) ki nahi hai, to aaj market band tha (weekend / NSE holiday).
-    Check khud fail ho jaye to True return karta hai (scan chalne dete hain).
-    """
-    try:
-        today_ist = datetime.now(ZoneInfo("Asia/Kolkata")).date()
-        idx = yf.download("^NSEI", period="7d", interval="1d",
-                          progress=False, auto_adjust=True)
-        idx = flatten_columns(idx)
-        if idx is None or idx.empty:
-            return True
-        last_candle = idx.index[-1].date()
-        if last_candle != today_ist:
-            print(f"Aaj ({today_ist}) market band tha. Last candle: {last_candle}. "
-                  "Scan skip kar raha hoon.")
-            return False
-        return True
-    except Exception as e:
-        print(f"[Warning] Market open check fail ({e}). Scan chala raha hoon.")
-        return True
-
+# ---------------------------------------------------------------------
+# 5. Main
+# ---------------------------------------------------------------------
 
 def main():
-    if not is_market_open_today():
-        return
-
     symbols = get_nse_stock_list()
     if not symbols:
         print("Stock list khali hai, script rok raha hoon.")
@@ -386,8 +366,6 @@ def main():
     timestamp = datetime.now().strftime("%Y%m%d_%H%M")
     out_file = f"ema200_crossover_results_{timestamp}.xlsx"
 
-    # Empty placeholder DataFrame use karke ExcelWriter create karte hain,
-    # phir actual sheets openpyxl ke through banate hain (custom layout ke liye).
     with pd.ExcelWriter(out_file, engine="openpyxl") as writer:
         write_bull_bear_sheet(writer, "EMA200_Daily", daily_bull, daily_bear)
         write_bull_bear_sheet(writer, "EMA200_Weekly", weekly_bull, weekly_bear)
