@@ -1,51 +1,39 @@
 [
   [
-    "AARON.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
     "ACCURACY.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
-    "ADL.NS",
+    "ADVAIT.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
-    "ALBERTDAVD.NS",
+    "ADVANCE.NS",
     "Daily",
     "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
     "AMRUTANJAN.NS",
     "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
   ],
   [
-    "ANDHRSUGAR.NS",
+    "ASHIANA.NS",
     "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
-  ],
-  [
-    "ARIHANTCAP.NS",
-    "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
   ],
   [
     "ASIANHOTNR.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
     "AVANTEL.NS",
@@ -54,19 +42,13 @@
     "2026-12-10"
   ],
   [
-    "BAJAJNIV.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
-    "BALAJITELE.NS",
+    "BALMLAWRIE.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
-    "BALMLAWRIE.NS",
+    "BALUFORGE.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-10"
@@ -78,34 +60,10 @@
     "2026-12-10"
   ],
   [
-    "CARTRADE.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
     "CHENNPETRO.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-10"
-  ],
-  [
-    "COSMOFIRST.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
-    "CSLFINANCE.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
-    "CTE.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
   ],
   [
     "CUB.NS",
@@ -114,10 +72,10 @@
     "2026-12-10"
   ],
   [
-    "CYBERTECH.NS",
+    "DBSTOCKBRO.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
     "DCW.NS",
@@ -134,44 +92,20 @@
   [
     "DEVX.NS",
     "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
   ],
   [
-    "ELGIEQUIP.NS",
+    "DIAMINESQ.NS",
     "Daily",
     "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
-    "EMAMILTD.NS",
-    "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
-  ],
-  [
-    "EMAMIREAL.NS",
+    "DONEAR.NS",
     "Daily",
     "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
-    "ENDURANCE.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
-    "EQUIPPP.NS",
-    "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
-  ],
-  [
-    "EXCELINDUS.NS",
-    "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
     "EXIDEIND.NS",
@@ -186,6 +120,12 @@
     "2026-12-10"
   ],
   [
+    "GANDHITUBE.NS",
+    "Daily",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
+  ],
+  [
     "GHCL.NS",
     "Daily",
     "Crossed ABOVE 200 EMA (Bullish)",
@@ -194,8 +134,8 @@
   [
     "GKWLIMITED.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
     "GMRAIRPORT.NS",
@@ -204,16 +144,28 @@
     "2026-12-10"
   ],
   [
-    "GROBTEA.NS",
+    "GODREJPROP.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
-    "HERITGFOOD.NS",
+    "GPTINFRA.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
+  ],
+  [
+    "GROBTEA.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
+  ],
+  [
+    "HCG.NS",
+    "Daily",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
     "HFCL.NS",
@@ -230,44 +182,44 @@
   [
     "HTMEDIA.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
-    "ICICIGI.NS",
+    "HYBRIDFIN.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
+  ],
+  [
+    "IKIO.NS",
+    "Daily",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
     "INFOBEAN.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
-    "INNOVACAP.NS",
-    "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
-  ],
-  [
-    "JINDALPHOT.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
     "JINDALPOLY.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
     "JKTYRE.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
+  ],
+  [
+    "JSWCEMENT.NS",
+    "Daily",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
     "JYOTISTRUC.NS",
@@ -282,10 +234,22 @@
     "2026-12-10"
   ],
   [
-    "KALAMANDIR.NS",
+    "KAVDEFENCE.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
+  ],
+  [
+    "KAYA.NS",
+    "Daily",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
+  ],
+  [
+    "KECL.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
   ],
   [
     "KEYFINSERV.NS",
@@ -294,16 +258,16 @@
     "2026-12-10"
   ],
   [
+    "KHADIM.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
+  ],
+  [
     "KIRIINDUS.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-10"
-  ],
-  [
-    "LANCORHOL.NS",
-    "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
   ],
   [
     "LICI.NS",
@@ -314,56 +278,50 @@
   [
     "LOYALTEX.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
-    "MARATHON.NS",
+    "LUXIND.NS",
     "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
+  ],
+  [
+    "MALUPAPER.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
+  ],
+  [
+    "MBEL.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
+  ],
+  [
+    "MIDHANI.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
   ],
   [
     "MOBIKWIK.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
     "MONTEIL.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
   ],
   [
     "NDL.NS",
     "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
-    "NEUEON.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
-    "NIRAJISPAT.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
-    "OMAXE.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
-    "ORICONENT.NS",
-    "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
     "PNGJL.NS",
@@ -374,14 +332,8 @@
   [
     "PREMIERPOL.NS",
     "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
-  ],
-  [
-    "PROSTARM.NS",
-    "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
   ],
   [
     "RAINBOW.NS",
@@ -402,6 +354,12 @@
     "2026-12-10"
   ],
   [
+    "SAFARI.NS",
+    "Daily",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
+  ],
+  [
     "SBILIFE.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
@@ -410,20 +368,26 @@
   [
     "SHREERAMA.NS",
     "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
+  ],
+  [
+    "SIGIND.NS",
+    "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
     "SINCLAIR.NS",
     "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
   ],
   [
-    "SOMATEX.NS",
+    "SOMANYCERA.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
     "SOTL.NS",
@@ -432,10 +396,16 @@
     "2026-12-10"
   ],
   [
-    "SRHHYPOLTD.NS",
+    "SRD.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
+  ],
+  [
+    "SSDL.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
     "SUNDRMFAST.NS",
@@ -446,8 +416,8 @@
   [
     "SUNTECK.NS",
     "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
   ],
   [
     "SUPRAJIT.NS",
@@ -456,34 +426,10 @@
     "2026-12-10"
   ],
   [
-    "SVLL.NS",
-    "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
-  ],
-  [
-    "SYSTMTXC.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
-  ],
-  [
-    "TARMAT.NS",
-    "Daily",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
-  ],
-  [
     "TATATECH.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-10"
-  ],
-  [
-    "TBOTEK.NS",
-    "Daily",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
   ],
   [
     "TMCV.NS",
@@ -494,8 +440,32 @@
   [
     "UMAEXPORTS.NS",
     "Daily",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
+  ],
+  [
+    "VAISHALI.NS",
+    "Daily",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-10"
+  ],
+  [
+    "VETO.NS",
+    "Daily",
     "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-09"
+    "2026-12-10"
+  ],
+  [
+    "VINCOFE.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
+  ],
+  [
+    "VINEETLAB.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
   ],
   [
     "VIYASH.NS",
@@ -504,10 +474,28 @@
     "2026-12-10"
   ],
   [
-    "WORTHPERI.NS",
+    "VOLTAMP.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
+  ],
+  [
+    "VRAJ.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
+  ],
+  [
+    "WSI.NS",
+    "Daily",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-10"
+  ],
+  [
+    "XPROINDIA.NS",
     "Daily",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-09"
+    "2026-12-10"
   ],
   [
     "A2ZINFRA.NS",
@@ -534,21 +522,15 @@
     "2026-12-13"
   ],
   [
-    "AMDIND.NS",
-    "Weekly",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-13"
-  ],
-  [
     "ANANTRAJ.NS",
     "Weekly",
     "Crossed ABOVE 200 EMA (Bullish)",
     "2026-12-13"
   ],
   [
-    "APOLLOTYRE.NS",
+    "APOLLOPIPE.NS",
     "Weekly",
-    "Crossed ABOVE 200 EMA (Bullish)",
+    "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-13"
   ],
   [
@@ -582,7 +564,25 @@
     "2026-12-13"
   ],
   [
-    "COSMOFIRST.NS",
+    "BEARDSELL.NS",
+    "Weekly",
+    "Crossed ABOVE 200 EMA (Bullish)",
+    "2026-12-13"
+  ],
+  [
+    "BOROLTD.NS",
+    "Weekly",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-13"
+  ],
+  [
+    "CENTENKA.NS",
+    "Weekly",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-13"
+  ],
+  [
+    "CREST.NS",
     "Weekly",
     "Crossed ABOVE 200 EMA (Bullish)",
     "2026-12-13"
@@ -594,21 +594,9 @@
     "2026-12-13"
   ],
   [
-    "ELDEHSG.NS",
+    "DBSTOCKBRO.NS",
     "Weekly",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-13"
-  ],
-  [
-    "EMIL.NS",
-    "Weekly",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-13"
-  ],
-  [
-    "GALAXYSURF.NS",
-    "Weekly",
-    "Crossed ABOVE 200 EMA (Bullish)",
+    "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-13"
   ],
   [
@@ -618,15 +606,9 @@
     "2026-12-13"
   ],
   [
-    "GAYAHWS.NS",
+    "GIPCL.NS",
     "Weekly",
     "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-13"
-  ],
-  [
-    "GFLLIMITED.NS",
-    "Weekly",
-    "Crossed ABOVE 200 EMA (Bullish)",
     "2026-12-13"
   ],
   [
@@ -654,15 +636,21 @@
     "2026-12-13"
   ],
   [
-    "JSWENERGY.NS",
+    "HINDCON.NS",
     "Weekly",
     "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-13"
   ],
   [
-    "KAUSHALYA.NS",
+    "JETFREIGHT.NS",
     "Weekly",
-    "Crossed ABOVE 200 EMA (Bullish)",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-13"
+  ],
+  [
+    "JSWENERGY.NS",
+    "Weekly",
+    "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-13"
   ],
   [
@@ -678,21 +666,15 @@
     "2026-12-13"
   ],
   [
-    "LAGNAM.NS",
-    "Weekly",
-    "Crossed BELOW 200 EMA (Bearish)",
-    "2026-12-13"
-  ],
-  [
     "LAMBODHARA.NS",
     "Weekly",
     "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-13"
   ],
   [
-    "MATRIMONY.NS",
+    "MANALIPETC.NS",
     "Weekly",
-    "Crossed ABOVE 200 EMA (Bullish)",
+    "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-13"
   ],
   [
@@ -704,13 +686,7 @@
   [
     "MCLEODRUSS.NS",
     "Weekly",
-    "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-13"
-  ],
-  [
-    "MITCON.NS",
-    "Weekly",
-    "Crossed ABOVE 200 EMA (Bullish)",
+    "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-13"
   ],
   [
@@ -732,7 +708,7 @@
     "2026-12-13"
   ],
   [
-    "NKIND.NS",
+    "NITIRAJ.NS",
     "Weekly",
     "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-13"
@@ -745,6 +721,12 @@
   ],
   [
     "ORIENTLTD.NS",
+    "Weekly",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-13"
+  ],
+  [
+    "PASHUPATI.NS",
     "Weekly",
     "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-13"
@@ -822,6 +804,12 @@
     "2026-12-13"
   ],
   [
+    "TOKYOPLAST.NS",
+    "Weekly",
+    "Crossed BELOW 200 EMA (Bearish)",
+    "2026-12-13"
+  ],
+  [
     "UNICHEMLAB.NS",
     "Weekly",
     "Crossed BELOW 200 EMA (Bearish)",
@@ -837,12 +825,6 @@
     "VCL.NS",
     "Weekly",
     "Crossed ABOVE 200 EMA (Bullish)",
-    "2026-12-13"
-  ],
-  [
-    "VHL.NS",
-    "Weekly",
-    "Crossed BELOW 200 EMA (Bearish)",
     "2026-12-13"
   ],
   [
